@@ -40,7 +40,7 @@ services:
 
     volumes:
       - wordpress_core:/var/www/html # named volume
-      - ./wordpress/wp-content:/var/www/html/wp-content # bind mount
+      - ./wordpress/wp-content:/var/www/html/wp-content:Z # bind mount
 
     depends_on:
       mariadb:
